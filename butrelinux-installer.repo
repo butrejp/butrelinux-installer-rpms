@@ -1,0 +1,6 @@
+[butrelinux-installer]
+name=ButreLinux Installer Packages
+baseurl=https://butrejp.github.io/butrelinux-installer-rpms/repo/el10/$basearch/
+enabled=1
+gpgcheck=0
+repo_gpgcheck=0
